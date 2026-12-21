@@ -4,9 +4,62 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Print Layout App</title>
+    <link rel="stylesheet" href="styles/reset.css" />
+    <link rel="stylesheet" href="styles/theme.css" />
+    <link rel="stylesheet" href="styles/app.css" />
+    <link rel="stylesheet" href="styles/page.css" />
+    <link rel="stylesheet" href="styles/dungeon-editor.css" />
+    <link rel="stylesheet" href="styles/dungeon-images.css" />
+    <link rel="stylesheet" href="styles/dungeon-text-blocks.css" />
+    <link rel="stylesheet" href="styles/dungeon-pins.css" />
+    <link rel="stylesheet" href="styles/cards.css" />
+    <link rel="stylesheet" href="styles/card-library.css" />
+    <link rel="stylesheet" href="styles/tokens.css" />
+    <link rel="stylesheet" href="styles/print.css" />
   </head>
   <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
+    <div id="app"></div>
+    <script src="js/data/game-icons.js"></script>
+    <script src="js/core/util.js"></script>
+    <script src="js/core/dom.js"></script>
+    <script src="js/core/markdown.js"></script>
+    <script src="js/core/page.js"></script>
+    <script src="js/core/sheet.js"></script>
+    <script src="js/core/zoom.js"></script>
+    <script src="js/core/selection.js"></script>
+    <script src="js/core/keyboard.js"></script>
+    <script src="js/core/drag.js"></script>
+    <script src="js/core/resize.js"></script>
+    <script src="js/core/imageFile.js"></script>
+    <script src="js/core/format.js"></script>
+    <script src="js/core/download.js"></script>
+    <script src="js/core/icons.js"></script>
+    <script src="js/storage/storage.js"></script>
+    <script src="js/shared/textControl.js"></script>
+    <script src="js/shared/viewport.js"></script>
+    <script src="js/shared/shell.js"></script>
+    <script src="js/features/cards/logo.js"></script>
+    <script src="js/features/cards/card.js"></script>
+    <script src="js/features/cards/settings.js"></script>
+    <script src="js/features/cards/deckFile.js"></script>
+    <script src="js/features/cards/exampleDeck.js"></script>
+    <script src="js/features/cards/cardSize.js"></script>
+    <script src="js/features/cards/cardView.js"></script>
+    <script src="js/features/cards/cardSheet.js"></script>
+    <script src="js/features/cards/cardLibrary.js"></script>
+    <script src="js/features/cards/cardLogoControl.js"></script>
+    <script src="js/features/cards/cardsTab.js"></script>
+    <script src="js/features/tokens/token.js"></script>
+    <script src="js/features/tokens/tokenView.js"></script>
+    <script src="js/features/tokens/tokenSheet.js"></script>
+    <script src="js/features/tokens/tokensTab.js"></script>
+    <script src="js/features/dungeon/image.js"></script>
+    <script src="js/features/dungeon/pin.js"></script>
+    <script src="js/features/dungeon/textBlock.js"></script>
+    <script src="js/features/dungeon/textBlockFlow.js"></script>
+    <script src="js/features/dungeon/crop.js"></script>
+    <script src="js/features/dungeon/pageCanvas.js"></script>
+    <script src="js/features/dungeon/dungeonTab.js"></script>
+    <script src="js/app.js"></script>
   </body>
 </html>
