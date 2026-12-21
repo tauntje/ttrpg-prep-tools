@@ -1,0 +1,34 @@
+:root {
+  --page-zoom: 0.6;
+  --font-sans: system-ui, sans-serif;
+  --sidebar-width: 320px;
+
+  /* Warm earth neutrals for a calm screen. */
+  --color-canvas: #f3ecdd;
+  --color-canvas-dot: #ded3bd;
+  --color-page: #ffffff;
+  --color-ink: #2f2a22;
+  --color-text: #3b342a;
+  --color-muted: #8a7f6d;
+
+  /* Shell and panel surfaces. */
+  --color-shell-bg: #3a322a;
+  --color-shell-ink: #f2ebdd;
+  --color-panel: #faf5ea;
+  --color-panel-border: #e6dcc8;
+
+  /* Terracotta accent. */
+  --color-accent: #b26a4c;
+  --color-accent-strong: #96563c;
+  --color-accent-soft: #f0e0d5;
+
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+
+  --shadow-page: 0 1px 2px rgb(47 42 34 / 8%), 0 12px 32px rgb(47 42 34 / 16%);
+  --shadow-soft: 0 1px 2px rgb(47 42 34 / 6%);
+  --shadow-dialog: 0 24px 70px rgb(25 20 16 / 32%);
+
+  --transition-fast: 120ms ease;
+}
